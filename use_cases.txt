@@ -1,0 +1,28 @@
+
+USE CASE DIAGRAMS
+
+
+USE CASE 1: Borrow Book
+
+Member
+ |
+ | search book
+ |
+Library System
+ |
+ | check availability
+ |
+Book issued
+
+
+USE CASE 2: Return Book
+
+Member
+ |
+ | return book
+ |
+Library System
+ |
+ | update status
+ |
+Book available

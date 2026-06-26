@@ -1,0 +1,22 @@
+
+BOOK STATE DIAGRAM
+
+
+Available
+    |
+    | Borrow
+    v
+Issued
+    |
+    | Return
+    v
+Available
+
+
+Possible overdue state:
+
+Issued
+   |
+   | Due date passed
+   v
+Overdue

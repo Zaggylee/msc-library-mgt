@@ -1,0 +1,41 @@
+
+SEQUENCE DIAGRAM
+
+BORROW BOOK
+
+Member -> UI:
+Request book
+
+UI -> Library System:
+Borrow request
+
+Library System -> Database:
+Check availability
+
+Database -> Library System:
+Book available
+
+Library System -> Book:
+Change status to Issued
+
+Library System -> Member:
+Confirm borrowing
+
+
+
+RETURN BOOK
+
+Member -> UI:
+Return request
+
+UI -> Library System:
+Return book
+
+Library System -> Database:
+Update record
+
+Database -> Library System:
+Success
+
+Library System -> Member:
+Return confirmed

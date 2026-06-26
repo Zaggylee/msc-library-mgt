@@ -1,0 +1,27 @@
+
+DATA MODEL
+
+Book:
+bookId, title, author, status
+
+Member:
+memberId, name, email
+
+Transaction:
+transactionId, bookId, memberId
+
+
+FUNCTIONAL MODEL
+
+The system can:
+- Manage books
+- Manage members
+- Process borrowing
+- Process returns
+- Track transactions
+
+
+BEHAVIORAL MODEL
+
+Book lifecycle:
+Available -> Issued -> Returned

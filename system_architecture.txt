@@ -1,0 +1,31 @@
+
+HIGH LEVEL ARCHITECTURE
+
++----------------+
+| UI Layer       |
+| Web/Mobile App |
++----------------+
+        |
+        v
++----------------+
+| Business Logic |
+| Library Rules  |
++----------------+
+        |
+        v
++----------------+
+| Data Access    |
+| Database       |
++----------------+
+
+
+COMPONENTS
+
+UI Layer:
+Handles user interaction.
+
+Business Logic:
+Handles borrowing rules and validation.
+
+Data Access:
+Stores books, members and transactions.

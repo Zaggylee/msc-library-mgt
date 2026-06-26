@@ -1,0 +1,26 @@
+
+SYSTEM ACTORS
+
+1. Librarian
+- Add books
+- Remove books
+- Manage members
+- Issue books
+- Receive returned books
+
+2. Member
+- Search books
+- Borrow books
+- Return books
+- View borrowed books
+
+
+KEY USE CASES
+
+- Search Book
+- Add Book
+- Register Member
+- Issue Book
+- Return Book
+- View Borrowing History
+- Manage Library Records

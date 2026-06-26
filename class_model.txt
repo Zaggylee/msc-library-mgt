@@ -1,0 +1,46 @@
+
+CLASS DIAGRAM
+
+
+Book
+----------------
+Attributes:
+- bookId
+- title
+- author
+- status
+
+Methods:
+- borrow()
+- returnBook()
+
+
+Member
+----------------
+Attributes:
+- memberId
+- name
+- email
+
+Methods:
+- borrowBook()
+- returnBook()
+
+
+Librarian
+----------------
+Methods:
+- addBook()
+- removeBook()
+
+
+BorrowTransaction
+----------------
+Attributes:
+- transactionId
+- borrowDate
+- returnDate
+
+Methods:
+- createTransaction()
+- closeTransaction()
